@@ -1,0 +1,9 @@
+:root{--bg:#f6f8f7;--fg:#0d2b33;--muted:#5f7479;--card:#fff;--line:#dde7e6;--soft:#e4f0ee;--acc:#0f5f6a;--acc-ink:#fff;--acc2:#0f5f6a;--navbg:rgba(246,248,247,.9);
+--hf:'Instrument Serif',Georgia,serif;--bf:Manrope,system-ui,sans-serif;--hw:400;--ls:-.01em;--h1:clamp(54px,7.6vw,112px);--h2:clamp(40px,5vw,74px);--mr:36px;--cr:20px;--cr2:26px;--br:999px;--lr:16px;
+--sbg:#0d2b33;--sfg:#bfe6e0;--bkbg:#0d2b33;--bkfg:#eef6f5;--bkmut:#9fbcbf;--fmbg:#f6f8f7}
+h1,h2{line-height:.98}h1 em,h2 em{color:#0f8b8d}.kick{color:#0f6b74;letter-spacing:.12em}
+.hero-split{background:radial-gradient(circle at 85% 15%,#d9efeb 0,transparent 48%)}.hbadge{border-radius:999px}
+.strip div{font-family:'Instrument Serif',serif;font-style:italic;font-size:32px}.strip i{color:#5fd0c4;opacity:1}
+.card{border-radius:20px;overflow:hidden}.ci{height:270px}.cb h3{font-size:30px}.reels{--rc:2;max-width:720px}
+.book h2 em{color:#8fe0d4}.pts i{background:#e4f0ee;color:#0f5f6a;border-radius:50%}
+html[lang=ar] h1,html[lang=ar] h2{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:700;letter-spacing:0}html[lang=ar] h1 em,html[lang=ar] h2 em{font-style:normal}
